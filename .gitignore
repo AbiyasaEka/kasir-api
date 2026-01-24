@@ -1,0 +1,5 @@
+kasir-api
+kasir-api.exe
+*.log
+.DS_Store
+tmp/main
